@@ -43,7 +43,7 @@
 
 :root {
   --radius: 0.625rem;
-  --background: #fefcf8;
+  --background: #fdf2f8;
   --foreground: #1a1a1a;
   --card: #ffffff;
   --card-foreground: #1a1a1a;
@@ -120,8 +120,8 @@
 }
 
 /* Custom Alhambra Bank Styles */
-.bg-cream {
-  background-color: #fefcf8;
+.bg-rose-light {
+  background-color: #fdf2f8;
 }
 
 .text-burgundy {

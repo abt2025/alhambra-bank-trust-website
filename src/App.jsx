@@ -13,6 +13,7 @@ import cayman1 from './assets/images/cayman1.jpg'
 import cayman2 from './assets/images/cayman2.jpg'
 import cayman3 from './assets/images/cayman3.jpg'
 import cayman4 from './assets/images/cayman4.jpg'
+import founderImage from './assets/founder-ali-al-sari-original.webp'
 
 function App() {
   const [currentSection, setCurrentSection] = useState('home')
@@ -92,12 +93,19 @@ function App() {
             Our mission is to build a borderless financial system that guarantees sovereignty, fosters inclusion, and protects and empowers every wealth journey.
           </p>
           <div className="flex space-x-4">
-            <Button className="bg-red-600 hover:bg-red-700 text-white px-8 py-6 text-lg">
-              Open Account
-            </Button>
-            <Button variant="outline" className="border-red-600 text-red-600 hover:bg-red-50 px-8 py-6 text-lg">
-              Schedule a Call
-            </Button>
+              <Button 
+            className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 text-lg"
+            onClick={() => alert('Open Account - Visit our office at Governors Square, 23 Lime Tree Bay Ave, West Bay, Grand Cayman or call +1-345-949-7089')}
+          >
+            Open Account
+          </Button>
+          <Button 
+            variant="outline" 
+            className="border-red-600 text-red-600 hover:bg-red-50 px-8 py-3 text-lg"
+            onClick={() => alert('Schedule a Call - Contact us at +1-345-949-7089 or email info@alhambrabank.ky to schedule your consultation')}
+          >
+            Schedule a Call
+          </Button>
           </div>
         </div>
         <div className="flex justify-end">
@@ -201,8 +209,12 @@ function App() {
         
         <div className="grid lg:grid-cols-3 gap-8 items-start">
           <div className="text-center">
-            <div className="w-48 h-48 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <Users className="w-24 h-24 text-gray-600" />
+            <div className="w-48 h-48 mx-auto mb-4 overflow-hidden rounded-full">
+              <img 
+                src={founderImage} 
+                alt="Ali Al-Sari, Founder & CEO" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <h3 className="text-2xl font-bold text-red-800">Ali Al-Sari</h3>
             <p className="text-red-600 font-semibold">Founder & Chief Executive Officer</p>
@@ -255,7 +267,21 @@ function App() {
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Multi-currency accounts</li>
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Credit facilities and lending</li>
           </ul>
-          <Button className="bg-red-600 hover:bg-red-700 text-white">Learn More</Button>
+          <div className="flex space-x-3">
+            <Button 
+              className="bg-red-600 hover:bg-red-700 text-white"
+              onClick={() => alert('Investment Management - Contact us at +1-345-949-7089 or investments@alhambrabank.ky for portfolio services')}
+            >
+              Learn More
+            </Button>
+            <Button 
+              variant="outline" 
+              className="border-red-600 text-red-600 hover:bg-red-50"
+              onClick={() => alert('Schedule a call with our Investment Management team')}
+            >
+              Schedule a Call
+            </Button>
+          </div>
         </div>
 
         <div className="bg-rose-50 p-8 rounded-xl border-l-4 border-red-600">
@@ -271,7 +297,21 @@ function App() {
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Foreign exchange services</li>
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Custody and safekeeping</li>
           </ul>
-          <Button className="bg-red-600 hover:bg-red-700 text-white">Learn More</Button>
+          <div className="flex space-x-3">
+            <Button 
+              className="bg-red-600 hover:bg-red-700 text-white"
+              onClick={() => alert('Investment Management - Contact us at +1-345-949-7089 or investments@alhambrabank.ky for portfolio services')}
+            >
+              Learn More
+            </Button>
+            <Button 
+              variant="outline" 
+              className="border-red-600 text-red-600 hover:bg-red-50"
+              onClick={() => alert('Schedule a call with our Investment Management team')}
+            >
+              Schedule a Call
+            </Button>
+          </div>
         </div>
 
         <div className="bg-rose-50 p-8 rounded-xl border-l-4 border-red-600">
@@ -287,7 +327,21 @@ function App() {
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Risk management</li>
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Performance reporting</li>
           </ul>
-          <Button className="bg-red-600 hover:bg-red-700 text-white">Learn More</Button>
+          <div className="flex space-x-3">
+            <Button 
+              className="bg-red-600 hover:bg-red-700 text-white"
+              onClick={() => alert('Investment Management - Contact us at +1-345-949-7089 or investments@alhambrabank.ky for portfolio services')}
+            >
+              Learn More
+            </Button>
+            <Button 
+              variant="outline" 
+              className="border-red-600 text-red-600 hover:bg-red-50"
+              onClick={() => alert('Schedule a call with our Investment Management team')}
+            >
+              Schedule a Call
+            </Button>
+          </div>
         </div>
 
         <div className="bg-rose-50 p-8 rounded-xl border-l-4 border-red-600">
@@ -303,7 +357,21 @@ function App() {
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Family office services</li>
             <li className="flex items-center"><span className="w-2 h-2 bg-red-600 rounded-full mr-3"></span>Philanthropic advisory</li>
           </ul>
-          <Button className="bg-red-600 hover:bg-red-700 text-white">Learn More</Button>
+          <div className="flex space-x-3">
+            <Button 
+              className="bg-red-600 hover:bg-red-700 text-white"
+              onClick={() => alert('Trust & Fiduciary - Contact us at +1-345-949-7089 or trust@alhambrabank.ky for wealth preservation services')}
+            >
+              Learn More
+            </Button>
+            <Button 
+              variant="outline" 
+              className="border-red-600 text-red-600 hover:bg-red-50"
+              onClick={() => alert('Schedule a call with our Trust & Fiduciary specialists')}
+            >
+              Schedule a Call
+            </Button>
+          </div>
         </div>
       </div>
     </div>
@@ -434,7 +502,7 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-cream">
+    <div className="min-h-screen bg-rose-50">
       {/* Header */}
       <header className="bg-white shadow-sm border-b">
         <div className="container mx-auto px-4">
@@ -469,16 +537,16 @@ function App() {
           <nav className="border-t">
             <div className="flex space-x-1 py-2">
               {[
-                { id: 'home', label: 'Home', color: 'bg-red-600' },
-                { id: 'about', label: 'About', color: 'bg-purple-600' },
-                { id: 'services', label: 'Services', color: 'bg-teal-600' },
-                { id: 'trading', label: 'Trading', color: 'bg-pink-600' },
-                { id: 'market-insights', label: 'Market Insights', color: 'bg-indigo-600' },
-                { id: 'ai-services', label: 'AI Services', color: 'bg-orange-600' },
-                { id: 'portfolio-tracker', label: 'Portfolio Tracker', color: 'bg-green-600' },
-                { id: 'blog', label: 'Blog', color: 'bg-yellow-600' },
-                { id: 'contact', label: 'Contact', color: 'bg-blue-600' },
-                { id: 'customer-login', label: 'Customer', color: 'bg-red-600' },
+                { id: 'home', label: 'Home', color: 'bg-red-600', number: '1' },
+                { id: 'about', label: 'About', color: 'bg-purple-600', number: '2' },
+                { id: 'services', label: 'Services', color: 'bg-teal-600', number: '3' },
+                { id: 'trading', label: 'Trading', color: 'bg-pink-500', number: '4' },
+                { id: 'market-insights', label: 'Market Insights', color: 'bg-indigo-600', number: '5' },
+                { id: 'ai-services', label: 'AI Services', color: 'bg-orange-500', number: '6' },
+                { id: 'portfolio-tracker', label: 'Portfolio Tracker', color: 'bg-green-600', number: '7' },
+                { id: 'blog', label: 'Blog', color: 'bg-yellow-500', number: '8' },
+                { id: 'contact', label: 'Contact', color: 'bg-blue-600', number: '9' },
+                { id: 'customer-login', label: 'Customer', color: 'bg-red-600', number: '10' },
               ].map((item, index) => (
                 <Button
                   key={item.id}
@@ -488,7 +556,7 @@ function App() {
                   }`}
                 >
                   {item.label}
-                  <span className="ml-1 text-xs bg-white text-gray-800 px-1 rounded">{index + 1}</span>
+                  <span className="ml-1 text-xs bg-white text-gray-800 px-1 rounded">{item.number}</span>
                 </Button>
               ))}
             </div>
